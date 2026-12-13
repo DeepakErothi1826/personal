@@ -1,0 +1,588 @@
+/**
+ * ============================================================================
+ * 10TH ANNIVERSARY SCRAPBOOK CONFIGURATION (2016 – 2026)
+ * ============================================================================
+ * HOW TO ADD YOUR OWN LOCAL PHOTOS & MUSIC:
+ * 1. Drop your photos inside:  /public/photos/
+ *    Example: /public/photos/first-date.jpg
+ * 2. Replace any `image` URL below with '/photos/your-filename.jpg'
+ * 3. Drop an MP3 track in /public/audio/our-song.mp3 and set `backgroundMusicUrl`
+ *    below (leave it as `null` to use the built-in gentle Web Audio music box).
+ * ============================================================================
+ */
+
+export const anniversaryData = {
+  // Couple & Dates
+  coupleNames: 'You & Me',
+  partnerPetName: 'My Favorite Person',
+  senderSignature: 'Yours, Always & Forever',
+  relationshipStartDate: '2016-12-13T00:00:00',
+  anniversaryDateLabel: 'December 13, 2026',
+  anniversaryYearCount: 10,
+
+  // Optional custom MP3 path (e.g., '/audio/our-song.mp3').
+  // When null, a warm generative ambient music-box melody plays instead.
+  backgroundMusicUrl: null,
+  vinylTrackTitle: 'Our 10-Year Melody',
+  vinylTrackArtist: 'Side A • 2016–2026',
+
+  // Opening Sealed Envelope & Playful Gate
+  opening: {
+    envelopeAddressee: 'For My Favorite Person — 10 Years in the Making',
+    postmarkLocation: 'DEC 13 2026',
+    postmarkSubtext: '10 YEARS OF US',
+    sealHint: 'Tap the wax seal to break it open',
+    modalQuestion:
+      'Before you open 10 years of us... quick question: Do you still choose me for the next 10?',
+    confirmButtonText: 'Always & Forever ❤️',
+    dodgeButtonText: 'Let me think...',
+    dodgeToasts: [
+      'Error 404: Option not available after 3,652 days together!',
+      'Nice try! That button expired sometime around Year 2 ❤️',
+      'System alert: You already stole my heart in 2016 — no refunds!',
+      'Still thinking? Look at the other button, it misses you ✨',
+    ],
+  },
+
+  // Hero Spread (Framed Keepsake Poster inspired by Reference 6)
+  hero: {
+    topStudioLabel: 'A DECADE OF US • 2016 – 2026',
+    headline: '10th Anniversary',
+    calendarMonthLabel: 'DECEMBER 2026',
+    highlightDay: 13,
+    dedicationParagraph:
+      'Ten luminous years of choosing each other in quiet mornings, wild adventures, and every ordinary Tuesday in between. I am still completely, madly, and endlessly captivated by your kind heart, tender soul, and the warmth you bring to every single day.',
+    // 12 Polaroids framing the Hero Keepsake Poster (matching Reference 6)
+    // Swap these URLs with '/photos/hero-1.jpg' ... '/photos/hero-12.jpg'
+    posterPolaroids: [
+      {
+        id: 'hero-1',
+        image:
+          'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=600&q=80',
+        caption: 'Where it began',
+        date: 'Dec 2016',
+        location: 'First Winter Walk',
+        rotation: -3,
+      },
+      {
+        id: 'hero-2',
+        image:
+          'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80',
+        caption: 'Golden hour laughs',
+        date: 'Jul 2017',
+        location: 'Hilltop Overlook',
+        rotation: 2,
+      },
+      {
+        id: 'hero-3',
+        image:
+          'https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=600&q=80',
+        caption: 'Coffee & rain',
+        date: 'Oct 2018',
+        location: 'Corner Café',
+        rotation: -2,
+      },
+      {
+        id: 'hero-4',
+        image:
+          'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=600&q=80',
+        caption: 'Hands intertwined',
+        date: 'May 2019',
+        location: 'Botanical Gardens',
+        rotation: 3,
+      },
+      {
+        id: 'hero-5',
+        image:
+          'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80',
+        caption: 'Parisian daydreams',
+        date: 'Sep 2020',
+        location: 'Evening Stroll',
+        rotation: -4,
+      },
+      {
+        id: 'hero-6',
+        image:
+          'https://images.unsplash.com/photo-1501901609772-df0848060b33?auto=format&fit=crop&w=600&q=80',
+        caption: 'My safe harbor',
+        date: 'Feb 2021',
+        location: 'Home Sweet Home',
+        rotation: 4,
+      },
+      {
+        id: 'hero-7',
+        image:
+          'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=600&q=80',
+        caption: 'Eyes only for you',
+        date: 'Aug 2022',
+        location: 'Coastal Drive',
+        rotation: -3,
+      },
+      {
+        id: 'hero-8',
+        image:
+          'https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=600&q=80',
+        caption: 'Dancing in the kitchen',
+        date: 'Nov 2023',
+        location: 'Midnight Vinyl',
+        rotation: 2,
+      },
+      {
+        id: 'hero-9',
+        image:
+          'https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=600&q=80',
+        caption: 'Sunset promises',
+        date: 'Apr 2024',
+        location: 'By the Lake',
+        rotation: -2,
+      },
+      {
+        id: 'hero-10',
+        image:
+          'https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?auto=format&fit=crop&w=600&q=80',
+        caption: 'Sunday mornings',
+        date: 'Jan 2025',
+        location: 'Warm Blankets',
+        rotation: 3,
+      },
+      {
+        id: 'hero-11',
+        image:
+          'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80',
+        caption: 'Still getting butterflies',
+        date: 'Sep 2025',
+        location: 'Autumn Trail',
+        rotation: -4,
+      },
+      {
+        id: 'hero-12',
+        image:
+          'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80',
+        caption: 'Ten years & counting',
+        date: 'Dec 2026',
+        location: 'Forever Ahead',
+        rotation: 3,
+      },
+    ],
+  },
+
+  // Signature Showcase Containers (Faithfully reproducing Refs 1, 2, 3, 4, 5, 7, 8, 9, 10)
+  signatureFeatures: {
+    // Reference 1: Deckle-Edge Cotton Card + Blue Plumeria
+    deckleFeatured: {
+      image:
+        'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85',
+      caption: 'Fvrt One 🤍🖤',
+      backStory:
+        'Even under the widest open sky, my eyes always find you first. Every frame with you feels like my favorite photograph.',
+      date: 'Summer 2024',
+      location: 'Under Open Skies',
+    },
+    // Reference 2: Dark Moss Botanical Frame + Gold Hibiscus
+    botanicalFeatured: {
+      scriptTitle: 'You & Me',
+      subScriptTitle: 'Always Home',
+      image:
+        'https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=800&q=85',
+      quote:
+        'Found peace in your presence. Like home I never knew I needed. Every glance tells a story, and I am loving every chapter.',
+      date: 'Autumn 2025',
+      location: 'Quiet Moments',
+    },
+    // Reference 3: Vintage Paris Postmark + Audio Memory Kraft Card
+    parisAudioCard: {
+      image:
+        'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=85',
+      caption: 'Ticket To Anywhere With You',
+      songTitle: 'La Vie En Rose (Our Song)',
+      durationLabel: '3:11',
+      backStory:
+        'I still remember humming this softly while watching the city lights blur past the train window. Anywhere with you is my favorite destination.',
+      date: 'Oct 2022',
+      location: 'Ticket To Anywhere',
+    },
+    // Reference 5: Happy Anniversary Red Ribbon + Film Strip + Retro Digicam
+    anniversaryFilmCard: {
+      bannerTitle: 'HAPPY ANNIVERSARY',
+      mainImage:
+        'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=800&q=85',
+      filmFrames: [
+        'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=400&q=80',
+        'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=400&q=80',
+        'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=400&q=80',
+      ],
+      caption: '10 Years Captured Frame by Frame',
+      date: 'Dec 13, 2026',
+      location: 'Our Keepsake Roll',
+    },
+    // Reference 8: HAPPY Anniversary TO US Deckle Sheet
+    happyUsSheet: {
+      image:
+        'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=900&q=85',
+      stickyNote: 'every moment with you is my favorite part of our story ♡',
+      bottomQuote: 'thank you for being my today and all of my tomorrows',
+      date: 'Dec 13, 2026',
+      location: 'Ten Years Strong',
+    },
+  },
+
+  // Interactive Polaroid Gallery ("Collect Beautiful Moments")
+  galleryEras: [
+    'All 10 Years',
+    'The Beginning',
+    'Our Adventures',
+    'Little Everyday Moments',
+  ],
+  galleryMemories: [
+    {
+      id: 'gal-1',
+      era: 'The Beginning',
+      frameStyle: 'parchment-tape', // Ref 10 style
+      image:
+        'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85',
+      caption: 'Our story ♡',
+      date: 'December 13, 2016',
+      location: 'Where Everything Started',
+      rotation: -2.5,
+      backNote:
+        'I remember how nervous my hands were and how effortlessly your smile dissolved every bit of doubt. That night changed the trajectory of my entire life.',
+    },
+    {
+      id: 'gal-2',
+      era: 'Our Adventures',
+      frameStyle: 'kraft-flower', // Ref 7 style
+      image:
+        'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=85',
+      caption: 'Collect beautiful moments ♡',
+      date: 'June 18, 2018',
+      location: 'Road Trip Up North',
+      rotation: 2,
+      backNote:
+        'Two coffees, a wrong turn on the coastal highway, and the best three hours of laughter we ever had. Even getting lost with you feels like arriving.',
+    },
+    {
+      id: 'gal-3',
+      era: 'Little Everyday Moments',
+      frameStyle: 'parchment-tape', // Ref 10 style
+      image:
+        'https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?auto=format&fit=crop&w=800&q=85',
+      caption: 'Together ♡',
+      date: 'November 4, 2019',
+      location: 'Sunday Pancakes',
+      rotation: -3,
+      backNote:
+        'Burned the first pancake, nailed the second, and danced in fuzzy socks while the kettle whistled. Ordinary mornings with you are pure magic.',
+    },
+    {
+      id: 'gal-4',
+      era: 'Our Adventures',
+      frameStyle: 'kraft-flower', // Ref 7 style
+      image:
+        'https://images.unsplash.com/photo-1501901609772-df0848060b33?auto=format&fit=crop&w=800&q=85',
+      caption: 'Be you. Do you. For you. ♡',
+      date: 'August 22, 2021',
+      location: 'Misty Mountain Cabin',
+      rotation: 3.5,
+      backNote:
+        'Watching the fog roll across the pine trees from the porch, wrapped in the same oversized sweater. I realized right then that home is a person, not a place.',
+    },
+    {
+      id: 'gal-5',
+      era: 'Little Everyday Moments',
+      frameStyle: 'parchment-tape', // Ref 10 style
+      image:
+        'https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=800&q=85',
+      caption: 'Always & Forever ♡',
+      date: 'February 14, 2023',
+      location: 'Living Room Fort',
+      rotation: -1.8,
+      backNote:
+        'Fairy lights strung over dining chairs, takeout boxes, and our favorite playlist on repeat. Still the finest five-star restaurant in the world to me.',
+    },
+    {
+      id: 'gal-6',
+      era: 'The Beginning',
+      frameStyle: 'kraft-flower', // Ref 7 style
+      image:
+        'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=85',
+      caption: 'Today is your day ♡',
+      date: 'October 9, 2024',
+      location: 'Golden Hour Fields',
+      rotation: 2.5,
+      backNote:
+        'The sun dipped behind the ridge and lit up your hair like spun gold. Eight years in, and my heart still skips a beat every single time you look at me.',
+    },
+    {
+      id: 'gal-7',
+      era: 'Little Everyday Moments',
+      frameStyle: 'parchment-tape', // Ref 10 style
+      image:
+        'https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=800&q=85',
+      caption: 'Us, always ♡',
+      date: 'December 13, 2025',
+      location: 'Our Little Home',
+      rotation: -2.2,
+      backNote:
+        'Ten years later and it is still the small things — your laugh across the kitchen, your hand finding mine without looking. Here is to a thousand more ordinary, extraordinary days.',
+    },
+  ],
+
+  // "10 Years, 10 Chapters" Interactive Timeline
+  timelineChapters: [
+    {
+      year: 1,
+      calendarYear: '2016 – 2017',
+      title: 'The First Spark',
+      date: 'December 13, 2016',
+      summary:
+        'Late-night conversations that stretched past sunrise, nervous smiles, and realizing we never wanted to say goodnight.',
+      image:
+        'https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: After our very first date, I wrote your name in the margin of my notebook and smiled at it for a week.',
+    },
+    {
+      year: 2,
+      calendarYear: '2017 – 2018',
+      title: 'Learning Each Other’s Rhythm',
+      date: 'Autumn 2017',
+      summary:
+        'Discovering how you take your coffee, the songs you hum when focused, and how easily our silences felt comfortable.',
+      image:
+        'https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: I still keep the movie ticket stub from that rainy Friday tucked inside my wallet.',
+    },
+    {
+      year: 3,
+      calendarYear: '2018 – 2019',
+      title: 'First Big Adventure',
+      date: 'Summer 2018',
+      summary:
+        'Packed bags, windows rolled down, singing off-key to old road-trip anthems, and watching stars far away from city lights.',
+      image:
+        'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: Seeing you asleep in the passenger seat while the sunrise hit your face is still one of my core memories.',
+    },
+    {
+      year: 4,
+      calendarYear: '2019 – 2020',
+      title: 'Weathering Storms Together',
+      date: 'Spring 2020',
+      summary:
+        'When the whole world slowed down, you became my anchor, my calm, and the brightest light inside four walls.',
+      image:
+        'https://images.unsplash.com/photo-1545232979-8bf68ee9b1af?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: Those quiet evenings cooking together taught me that we could survive anything as long as we had each other.',
+    },
+    {
+      year: 5,
+      calendarYear: '2020 – 2021',
+      title: 'Half a Decade of Us',
+      date: 'December 13, 2021',
+      summary:
+        'Five years celebrated with handwritten vows on café napkins and a promise that our best chapters were still unwritten.',
+      image:
+        'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: I knew at Year 5 that "forever" wasn’t long enough with you.',
+    },
+    {
+      year: 6,
+      calendarYear: '2021 – 2022',
+      title: 'Building Our Little Sanctuary',
+      date: 'July 2022',
+      summary:
+        'Mismatched mugs, tangled fairy lights, shelves full of shared books, and turning empty rooms into our warmest memories.',
+      image:
+        'https://images.unsplash.com/photo-1501901609772-df0848060b33?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: Even an empty floor felt like a palace the first night we ate pizza surrounded by moving boxes.',
+    },
+    {
+      year: 7,
+      calendarYear: '2022 – 2023',
+      title: 'Chasing Sunsets & Dreams',
+      date: 'Spring 2023',
+      summary:
+        'Cheering the loudest for each other’s milestones, wiping away tired tears, and celebrating every small victory.',
+      image:
+        'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: Watching you shine when you achieve something you worked hard for makes me prouder than anything of my own.',
+    },
+    {
+      year: 8,
+      calendarYear: '2023 – 2024',
+      title: 'Kitchen Slow Dances',
+      date: 'Winter 2023',
+      summary:
+        'Finding romance not just on grand anniversaries, but in grocery aisles, forehead kisses, and shared midnight snacks.',
+      image:
+        'https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: You still give me butterflies when you laugh with your whole heart.',
+    },
+    {
+      year: 9,
+      calendarYear: '2024 – 2025',
+      title: 'Deeper Roots, Higher Skies',
+      date: 'Autumn 2025',
+      summary:
+        'Nine years of knowing each other’s flaws, dreams, and quiet prayers—and choosing each other more tenderly than ever.',
+      image:
+        'https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: Every year I fall in love with a new version of you—wiser, kinder, and somehow even more radiant.',
+    },
+    {
+      year: 10,
+      calendarYear: '2025 – 2026',
+      title: 'A Decade of Forever',
+      date: 'December 13, 2026',
+      summary:
+        '3,652 days of love, grace, inside jokes, and unshakeable partnership. Here is to the next ten—and every lifetime after.',
+      image:
+        'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80',
+      secretNote:
+        'Secret Confession: If I had to live every single day of the last 10 years over again, I would find you even sooner.',
+    },
+  ],
+
+  // Midnight Ink Section (Refs 4 & 9): Interactive "Reasons I Love You" Deck + Moody Polaroids
+  midnightSection: {
+    headingTop: 'Collect',
+    headingScript: 'beautiful',
+    headingBottom: 'moments.',
+    tapeQuote: 'memories over everything',
+    centerQuoteTop: 'Every picture has a story',
+    centerQuoteScript: 'to tell.',
+    spiralNoteTitle: 'memories',
+    spiralNoteBody: 'keep the good moments close.',
+    bottomWhisper: 'good days made of this ♡.',
+    // 3 Midnight Polaroids (matching Reference 9 layout)
+    midnightPolaroids: [
+      {
+        id: 'mid-1',
+        image:
+          'https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=700&q=85',
+        caption: 'play your own kind of story. ♡',
+        date: 'Midnight Walk • 2022',
+        location: 'Under City Lights',
+        tapeType: 'kraft',
+        hasButterfly: true,
+        backNote:
+          'You make even the darkest midnight feel like a warm summer afternoon.',
+      },
+      {
+        id: 'mid-2',
+        image:
+          'https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=85',
+        caption: 'lost in thoughts, found in us. ☆',
+        date: 'Stargazing • 2024',
+        location: 'Rooftop Blanket',
+        hasThumbtack: true,
+        hasPaperHeart: true,
+        backNote:
+          'Counting constellations while your head rested on my shoulder—my favorite kind of quiet.',
+      },
+      {
+        id: 'mid-3',
+        image:
+          'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=700&q=85',
+        caption: 'good things take time ♡',
+        date: 'Dec 2025',
+        location: 'Winter Lights',
+        tapeType: 'dark-grid',
+        backNote:
+          'Ten years proved that the finest love story is written slowly, tenderly, one day at a time.',
+      },
+    ],
+    // Interactive Deck: "10 Things I Adore About You"
+    reasonsDeckTitle: '10 things I adore about you',
+    reasons: [
+      {
+        number: '01',
+        title: 'Your Radiant Laugh',
+        note: 'The way your whole face lights up—and how it instantly melts away my hardest days.',
+      },
+      {
+        number: '02',
+        title: 'The Way You Care',
+        note: 'You remember the smallest details people mention once and turn them into gentle surprises.',
+      },
+      {
+        number: '03',
+        title: 'Your Quiet Courage',
+        note: 'Even when storms roll in, you stand tall with grace and remind me we are a team.',
+      },
+      {
+        number: '04',
+        title: 'Your Hand in Mine',
+        note: 'After ten whole years, the moment our fingers lace together I still get butterflies.',
+      },
+      {
+        number: '05',
+        title: 'Our Inside Jokes',
+        note: 'One glance across a crowded room and we both know the exact punchline without a word.',
+      },
+      {
+        number: '06',
+        title: 'Your Morning Voice',
+        note: 'Half-asleep, warm, and soft—my favorite sound to wake up to in the entire universe.',
+      },
+      {
+        number: '07',
+        title: 'How You Dream Big',
+        note: 'Watching your eyes spark when you talk about what excites you makes me fall for you all over again.',
+      },
+      {
+        number: '08',
+        title: 'Your Endless Patience',
+        note: 'Thank you for loving me gently on my clumsy days and celebrating me wildly on my best ones.',
+      },
+      {
+        number: '09',
+        title: 'Your Spontaneous Joy',
+        note: 'Turning random errands into road trips and rainy nights into living-room dance floors.',
+      },
+      {
+        number: '10',
+        title: 'Simply Being You',
+        note: 'You do not have to try to be extraordinary—just being beside you makes life a work of art.',
+      },
+    ],
+  },
+
+  // Final Love Letter (Reference 11: Deckle-edge cotton sheet + kraft corner note)
+  loveLetter: {
+    salutation: 'My Dearest Love,',
+    paragraphs: [
+      'Ten years ago today, on December 13, 2016, we stepped into a story neither of us could have imagined would become so wonderfully, deeply ours.',
+      'Across 3,652 sunrises, countless cups of coffee, shared playlists, late-night talks, quiet tears, and unstoppable laughter, you have been my truest companion and my sweetest home.',
+      'People talk about butterflies as something that only happens at the beginning—but ten years later, watching you smile across the room still sends a flutter straight to my chest.',
+      'Thank you for choosing me in every season, for growing beside me with such patience and grace, and for turning ordinary days into keepsakes I will treasure forever.',
+      'Today is only the end of our first chapter. I cannot wait to write Year 11, Year 20, and a lifetime of small, golden moments with you.',
+    ],
+    closing: 'Forever & Always Yours,',
+    signature: 'With All My Love ❤️',
+    kraftCornerNote: 'there is beauty in small things. ♡',
+    finaleButtonText: 'Make a Wish for Year 11 ✨',
+  },
+
+  // Surprise Gift / Date-Night Voucher Pop-Up Modal
+  surpriseVoucher: {
+    headerLabel: 'OFFICIAL KEEPSAKE VOUCHER • NO. 101226',
+    title: 'Our 10th Anniversary Surprise',
+    redeemableFor:
+      'Redeemable for: Our 10th Anniversary Candlelight Dinner & Surprise Weekend Getaway',
+    details:
+      'Pack something cozy, bring your brightest smile, and leave the itinerary to me. Valid immediately—and forever.',
+    dateIssued: 'Issued: December 13, 2026',
+    wishPrompt: 'Close your eyes, blow out the candle, and make a wish for our 11th year...',
+    wishConfirmedMessage:
+      'Wish sealed in starlight ✨ Your anniversary surprise voucher is officially unlocked!',
+  },
+};
