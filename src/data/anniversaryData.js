@@ -11,6 +11,21 @@
  * ============================================================================
  */
 
+const BASE_URL = import.meta.env.BASE_URL;
+
+const withBase = (value) =>
+  typeof value === 'string' && value.startsWith('/') ? `${BASE_URL}${value.slice(1)}` : value;
+
+const normalizeAssets = (value) => {
+  if (Array.isArray(value)) return value.map(normalizeAssets);
+  if (value && typeof value === 'object') {
+    return Object.fromEntries(
+      Object.entries(value).map(([key, item]) => [key, normalizeAssets(item)]),
+    );
+  }
+  return withBase(value);
+};
+
 const localPhoto = (n) => `/photos/moment-${String(n).padStart(2, '0')}.jpeg`;
 
 const extraGalleryCaptions = [
@@ -70,7 +85,7 @@ const extraGalleryMemories = extraGalleryPhotos.map((photoNumber, i) => ({
   backNote: extraGalleryNotes[i % extraGalleryNotes.length],
 }));
 
-export const anniversaryData = {
+const data = {
   // Couple & Dates
   coupleNames: 'Jana & Me',
   partnerPetName: 'Jana',
@@ -672,3 +687,5 @@ export const anniversaryData = {
       'Wish sealed in starlight, Jana ✨ Your anniversary surprise voucher is officially unlocked!',
   },
 };
+
+export const anniversaryData = normalizeAssets(data);
